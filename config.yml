@@ -1,0 +1,12 @@
+session:
+  enabled: true
+  timeout-minutes: 30
+security:
+  min-password-length: 6
+  max-attempts: 5
+  kick-on-timeout-seconds: 60
+titles:
+  enabled: true
+  fade-in-ticks: 10
+  stay-ticks: 200
+  fade-out-ticks: 20

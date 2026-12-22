@@ -1,0 +1,17 @@
+prefix: "<gradient:#38bdf8:#818cf8><b>LapisAuth</b></gradient> <dark_gray>»</dark_gray> "
+register-prompt:
+  title: "<gold><b>REGISTER</b></gold>"
+  subtitle: "<yellow>Use <white>/register <pass> <pass></white></yellow>"
+  chat: "<gray>Please register using <white>/register <password> <password></white>"
+login-prompt:
+  title: "<aqua><b>LOGIN</b></aqua>"
+  subtitle: "<yellow>Use <white>/login <password></white></yellow>"
+  chat: "<gray>Please login using <white>/login <password></white>"
+register-success: "<green>Account registered! You are now logged in.</green>"
+login-success: "<green>Welcome back! Successfully logged in.</green>"
+wrong-password: "<red>Wrong password! Attempts left: <white>%attempts%</white></red>"
+password-mismatch: "<red>Passwords do not match.</red>"
+already-registered: "<red>Account already registered. Use /login.</red>"
+not-registered: "<red>Account not registered. Use /register.</red>"
+password-changed: "<green>Password updated successfully.</green>"
+timeout-kick: "<red>Login timeout! Please reconnect.</red>"
